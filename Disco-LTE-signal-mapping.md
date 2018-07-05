@@ -1,3 +1,5 @@
+** Only for hilink mode modem **
+
 1. Copy <br />
 `disco/uavpal/bin/uavpal_disco.sh` <br />
 `disco/uavpal/bin/uavpal_web.sh` <br />
