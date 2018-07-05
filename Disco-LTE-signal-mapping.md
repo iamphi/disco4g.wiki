@@ -2,7 +2,7 @@
 `disco/uavpal/bin/uavpal_disco.sh` <br />
 `disco/uavpal/bin/uavpal_web.sh` <br />
 `disco/uavpal/bin/websocketd` <br />
-to your Disco.
+to your Disco (`/data/ftp/uavpal/bin`).
 2. Mark them as executables `chmod a+x`
 3. Reboot Disco.
 4. On a computer, open with a browser: `map/setup.html`
