@@ -7,9 +7,10 @@
 to your Disco (`/data/ftp/uavpal/bin`).
 2. Mark them as executables `chmod a+x`
 3. Reboot Disco.
-4. On a computer, open with a browser: `map/setup.html`
-5. Fill in and save values.
-6. Click "Ready to Map!"
-7. Click "Start" at lower left.
+4. Connect your computer/device to the Disco's wifi or the Disco's Zerotier network.
+5. Open with a browser: `map/setup.html`
+6. Fill in and save values.
+7. Click "Ready to Map!"
+8. Click "Start" at lower left. If using Zerotier, add `?discozip=[disco's zerotier ip]` to `index.html`
 
 Sample video of a replay: https://youtu.be/-GPQndKWVr8
