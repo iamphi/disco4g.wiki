@@ -9,3 +9,5 @@ to your Disco (`/data/ftp/uavpal/bin`).
 5. Fill in and save values.
 6. Click "Ready to Map!"
 7. Click "Start" at lower left.
+
+Sample video of a replay: https://youtu.be/-GPQndKWVr8
