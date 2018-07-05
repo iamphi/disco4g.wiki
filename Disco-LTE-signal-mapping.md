@@ -11,6 +11,7 @@ to your Disco (`/data/ftp/uavpal/bin`).
 5. Open with a browser: `map/setup.html`
 6. Fill in and save values.
 7. Click "Ready to Map!"
-8. Click "Start" at lower left. If using Zerotier, add `?discozip=[disco's zerotier ip]` to `index.html`
+8. Click "Start" at lower left. If using Zerotier, add `?discozip=[disco's zerotier ip]` to `index.html` <br />
+(eg `file:///..../disco4g/map/index.html?discozip=12.34.56.78`)
 
 Sample video of a replay: https://youtu.be/-GPQndKWVr8
