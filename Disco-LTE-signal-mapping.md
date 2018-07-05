@@ -1,4 +1,5 @@
-**Only for hilink mode modem!**
+**Only for hilink mode modem!** <br />
+Works well in Chrome. A little slow in Firefox.
 
 1. Copy <br />
 `disco/uavpal/bin/uavpal_disco.sh` <br />
