@@ -14,4 +14,7 @@ to your Disco (`/data/ftp/uavpal/bin`).
 8. Click "Start" at lower left. If using Zerotier, add `?discozip=[disco's zerotier ip]` to `index.html` <br />
 (eg `file:///..../disco4g/map/index.html?discozip=12.34.56.78`)
 
+* `trackCellTower=false` http param to turn off cell tower tracking. For those without access to good cell tower location data.
+* The web app cache cell towers location to localStorage. Clear localStorage if you want to recache tower locations. Beware, tokens and mobile provider information are also stored in localStorage.
+
 Sample video of a replay: https://youtu.be/-GPQndKWVr8
